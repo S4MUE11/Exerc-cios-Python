@@ -1,0 +1,4 @@
+--- Começo: 2025-08-28 21:31:23.254846 ---
+Esta é uma linha escrita dentro do bloco with.
+Outra linha para o arquivo.
+--- Fim: 2025-08-28 21:31:23.255187 ---
